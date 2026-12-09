@@ -9,7 +9,7 @@ export default function Footer() {
                     <div className="flex items-center">
                         <Image
                             className="w-10 h-10"
-                            src="/img/mecani logo.png"
+                            src="/img/icon.png"
                             alt="MecaniCerca"
                             width={40}
                             height={40}
