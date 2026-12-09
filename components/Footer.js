@@ -32,8 +32,6 @@ export default function Footer() {
                         Navegación
                     </span>
                     <a href="#features" className="hover:text-orange-400">Servicios</a>
-                    <a href="#about" className="hover:text-orange-400">Nosotros</a>
-                    <a href="#emergency" className="hover:text-orange-400">Emergencia 911</a>
                 </div>
 
                 <div className="flex flex-col gap-2 text-sm text-blue-200">
