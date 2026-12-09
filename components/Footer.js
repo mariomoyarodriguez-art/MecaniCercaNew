@@ -15,8 +15,8 @@ export default function Footer() {
                             height={40}
                         />
                         <h2 className="text-2xl font-extrabold ml-2">
-                            <span className="text-black [-webkit-text-stroke:.2px_white]">Mecani</span>
-                            <span className="text-blue-900 [-webkit-text-stroke:.2px_white]">Cerca</span>
+                            <span className="text-black">Mecani</span>
+                            <span className="text-blue-900">Cerca</span>
                         </h2>
                     </div>
                     <p className="text-orange-400 font-bold text-sm">
