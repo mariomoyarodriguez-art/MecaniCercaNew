@@ -168,14 +168,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
             Contraseña
           </label>
 
-          {esRegistro && (
-            <Link
-              href="/recuperar"
-              className="text-xs text-primary hover:underline"
-            >
-              Recuperar contraseña
-            </Link>
-          )}
+          
         </div>
 
         <div className="relative">
@@ -252,9 +245,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
             className="h-4 w-4 rounded accent-primary"
           />
 
-          <span className="text-sm text-on-surface-variant">
-            Mantener sesión activa
-          </span>
+          
         </label>
       )}
 
