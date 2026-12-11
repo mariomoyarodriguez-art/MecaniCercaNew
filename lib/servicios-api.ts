@@ -17,7 +17,8 @@ export async function autorizar(request: Request) {
       return errorApi("Permiso insuficiente.", 403);
     }
     return null;
-  } catch {
+  } catch (err) {
+    console.error("Error al verificar token:", err);
     return errorApi("Token invalido o vencido.", 401);
   }
 }
