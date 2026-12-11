@@ -9,14 +9,14 @@ export default function Footer() {
                     <div className="flex items-center">
                         <Image
                             className="w-10 h-10"
-                            src="/img/mecani logo.png"
+                            src="/img/icon.png"
                             alt="MecaniCerca"
                             width={40}
                             height={40}
                         />
                         <h2 className="text-2xl font-extrabold ml-2">
-                            <span className="text-black [-webkit-text-stroke:.2px_white]">Mecani</span>
-                            <span className="text-blue-900 [-webkit-text-stroke:.2px_white]">Cerca</span>
+                            <span className="text-black">Mecani</span>
+                            <span className="text-blue-900">Cerca</span>
                         </h2>
                     </div>
                     <p className="text-orange-400 font-bold text-sm">
@@ -32,8 +32,6 @@ export default function Footer() {
                         Navegación
                     </span>
                     <a href="#features" className="hover:text-orange-400">Servicios</a>
-                    <a href="#about" className="hover:text-orange-400">Nosotros</a>
-                    <a href="#emergency" className="hover:text-orange-400">Emergencia 911</a>
                 </div>
 
                 <div className="flex flex-col gap-2 text-sm text-blue-200">

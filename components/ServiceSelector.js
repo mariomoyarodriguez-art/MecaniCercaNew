@@ -102,7 +102,7 @@ export default function ServiceSelector() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-4 border-b border-gray-100">
         <div>
           <span className="text-xs uppercase tracking-wider font-bold text-blue-600 bg-blue-50 px-3 py-1 rounded-full">
-            Asistencia Vial y Talleres Hub
+            Asistencia Vial y Talleres
           </span>
           <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mt-2">
             Solicitar Auxilio Inmediato

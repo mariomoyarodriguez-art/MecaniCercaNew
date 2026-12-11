@@ -168,14 +168,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
             Contraseña
           </label>
 
-          {esRegistro && (
-            <Link
-              href="/recuperar"
-              className="text-xs text-primary hover:underline"
-            >
-              Recuperar contraseña
-            </Link>
-          )}
+          
         </div>
 
         <div className="relative">
@@ -242,21 +235,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
         </div>
       )}
 
-      {/* Mantener sesión: solo en login */}
-      {!esRegistro && (
-        <label className="flex items-center gap-2 cursor-pointer">
-          <input
-            id="remember"
-            name="remember"
-            type="checkbox"
-            className="h-4 w-4 rounded accent-primary"
-          />
-
-          <span className="text-sm text-on-surface-variant">
-            Mantener sesión activa
-          </span>
-        </label>
-      )}
+      
 
       {/* Mensaje de error */}
       {error && (

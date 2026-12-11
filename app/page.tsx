@@ -1,5 +1,4 @@
 import Navbar from "@/components/Navbar";
-import Hero from "@/components/Hero";
 import SocialProof from "@/components/socialProof";
 import ServiceSelector from "@/components/ServiceSelector";
 import Link from "next/dist/client/link";
@@ -44,7 +43,6 @@ export default function Home() {
         </div>
       </div>
       <ServiceSelector />
-      {/* <Hero /> */}
       <section className="px-10">
         <h1 className="text-black text-4xl font-bold px-10">
           Prestadores de Auxilio en Tiempo Real
