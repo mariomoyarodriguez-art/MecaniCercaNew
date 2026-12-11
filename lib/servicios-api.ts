@@ -1,5 +1,5 @@
 import "server-only";
-import { adminAuth } from "@/lib/firebase-admin";
+import { adminApp } from "@/lib/firebase-admin";
 
 export function errorApi(mensaje: string, status: number) {
   return Response.json({ mensaje }, { status });
@@ -11,7 +11,8 @@ export async function autorizar(request: Request) {
     ?.match(/^Bearer ([^\s]+)$/i)?.[1];
   if (!token) return errorApi("Falta el token.", 401);
   try {
-    const usuario = await adminAuth.verifyIdToken(token);
+    const { getAuth } = await import("firebase-admin/auth");
+    const usuario = await getAuth(adminApp).verifyIdToken(token);
     if (usuario.admin !== true) {
       return errorApi("Permiso insuficiente.", 403);
     }
